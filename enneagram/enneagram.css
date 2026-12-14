@@ -1,0 +1,148 @@
+:root {
+    --T1: #85511e;
+    --T2: #9e3558;
+    --T3: #9a5016;
+    --T4: #63428a;
+    --T5: #236477;
+    --T6: #2c6b57;
+    --T7: #8f5d14;
+    --T8: #8b2e2e;
+    --T9: #3f6a34;
+}
+
+.enneagram-circle {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.enn-cell {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 12px;
+    text-align: center;
+}
+
+.enn-num {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 2.15rem;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 6px;
+    line-height: 1.1;
+}
+
+.enn-name {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--ink-soft);
+    display: block;
+}
+
+.result-type-badge {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: clamp(2.75rem, 8vw, 4.5rem);
+    font-weight: 500;
+    font-style: italic;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.enneagram-breakdown {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.enn-score-row {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 28px;
+    display: grid;
+    grid-template-columns: 36px 156px 1fr 48px;
+    gap: 16px;
+    align-items: center;
+}
+
+.enn-score-num {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.65rem;
+    font-weight: 500;
+    line-height: 1;
+}
+
+.enn-score-label {
+    font-size: 0.9375rem;
+    font-weight: 600;
+}
+
+.enn-bar-track {
+    height: 6px;
+    border-radius: 999px;
+    background: var(--border);
+    overflow: hidden;
+}
+
+.enn-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+    transition: width 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.enn-pct {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    text-align: right;
+    color: var(--muted);
+}
+
+.result-detail {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 36px 40px;
+    margin-bottom: 18px;
+}
+
+.detail-section {
+    margin-bottom: 28px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.detail-section:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.detail-label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 10px;
+}
+
+.detail-content {
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.72;
+    color: var(--ink);
+    max-width: 68ch;
+}
+
+@media (max-width: 640px) {
+    .enneagram-circle { grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 22px 0; }
+    .enn-cell { padding: 14px 8px; }
+    .enn-score-row { padding: 16px 20px; grid-template-columns: 28px 1fr 46px; gap: 8px 12px; }
+    .enn-bar-track { grid-column: 1 / -1; order: 4; }
+    .result-detail { padding: 24px 20px; }
+}

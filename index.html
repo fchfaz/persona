@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PersonA - Personality Assessments</title>
+  <meta name="description"
+    content="A collection of psychological personality assessments. Explore your traits through the Big Five, Enneagram, Attachment Theory, and the Dark Triad.">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="lang-switcher.css">
+  <script src="theme.js"></script>
+</head>
+
+<body>
+  <nav class="top-nav">
+    <div class="lang-switcher">
+      <a href="index.html" class="lang-btn active">EN</a>
+      <div class="lang-divider"></div>
+      <a href="id/index.html" class="lang-btn">ID</a>
+    </div>
+    <button type="button" class="theme-switcher" id="theme-toggle" aria-label="Toggle dark and light theme" aria-pressed="false" title="Toggle theme">
+      <span class="theme-opt active" data-theme-opt="light" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+      <span class="lang-divider" aria-hidden="true"></span>
+      <span class="theme-opt" data-theme-opt="dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+    </button>
+  </nav>
+  <div class="container">
+
+    <header>
+      <div class="eyebrow">Personality Assessment Suite</div>
+      <h1><span>Persona</span></h1>
+      <p class="subtitle">Four psychological assessments · Choose a test to begin</p>
+    </header>
+
+    <div class="tests-grid">
+
+      <article class="test-card" id="card-bigfive">
+        <div class="test-card-top">
+          <div class="test-tag" style="color:var(--accent-1)">Scientific</div>
+          <div class="test-questions">25 questions</div>
+        </div>
+        <div class="test-icon" style="color:var(--accent-1)">O C E A N</div>
+        <h2 class="test-title"><a href="ocean/index.html" class="test-card-link">The Big Five</a></h2>
+        <p class="test-sub">OCEAN Model</p>
+        <p class="test-desc">The standard model in personality psychology. Measures five core traits on a continuous
+          spectrum for a clear, validated picture of who you are.</p>
+        <div class="test-traits">
+          <span style="color:var(--c-O)">Openness</span>
+          <span style="color:var(--c-C)">Conscientiousness</span>
+          <span style="color:var(--c-E)">Extraversion</span>
+          <span style="color:var(--c-A)">Agreeableness</span>
+          <span style="color:var(--c-N)">Neuroticism</span>
+        </div>
+        <div class="test-cta"><span class="test-cta-label">Take test →</span></div>
+      </article>
+
+      <article class="test-card" id="card-enneagram">
+        <div class="test-card-top">
+          <div class="test-tag" style="color:var(--accent-2)">Typology</div>
+          <div class="test-questions">36 questions</div>
+        </div>
+        <div class="test-icon" style="color:var(--accent-2)">①②③④⑤⑥⑦⑧⑨</div>
+        <h2 class="test-title"><a href="enneagram/index.html" class="test-card-link">Enneagram</a></h2>
+        <p class="test-sub">Nine Personality Types</p>
+        <p class="test-desc">A model of nine interconnected personality types rooted in core motivations, fears,
+          and desires rather than surface behaviors alone.</p>
+        <div class="test-traits">
+          <span style="color:var(--accent-2)">Core Motivation</span>
+          <span style="color:var(--accent-2)">Basic Fear</span>
+          <span style="color:var(--accent-2)">Wing Type</span>
+        </div>
+        <div class="test-cta"><span class="test-cta-label">Take test →</span></div>
+      </article>
+
+      <article class="test-card" id="card-attachment">
+        <div class="test-card-top">
+          <div class="test-tag" style="color:var(--accent-3)">Relational</div>
+          <div class="test-questions">28 questions</div>
+        </div>
+        <div class="test-icon" style="color:var(--accent-3)">◎</div>
+        <h2 class="test-title"><a href="attachment/index.html" class="test-card-link">Attachment Theory</a></h2>
+        <p class="test-sub">The Four Attachment Styles</p>
+        <p class="test-desc">Rooted in developmental psychology, your attachment style shapes how you form bonds, handle
+          intimacy, and respond to closeness in relationships.</p>
+        <div class="test-traits">
+          <span style="color:var(--c-secure)">Secure</span>
+          <span style="color:var(--c-anxious)">Anxious</span>
+          <span style="color:var(--c-avoidant)">Avoidant</span>
+          <span style="color:var(--c-disorganized)">Disorganized</span>
+        </div>
+        <div class="test-cta"><span class="test-cta-label">Take test →</span></div>
+      </article>
+
+      <article class="test-card" id="card-darktriad">
+        <div class="test-card-top">
+          <div class="test-tag" style="color:var(--accent-4)">Shadow</div>
+          <div class="test-questions">27 questions</div>
+        </div>
+        <div class="test-icon" style="color:var(--accent-4)">▲</div>
+        <h2 class="test-title"><a href="dark-triad/index.html" class="test-card-link">The Dark Triad</a></h2>
+        <p class="test-sub">Narcissism · Machiavellianism · Psychopathy</p>
+        <p class="test-desc">A clinical personality framework measuring three socially aversive traits. Understanding
+          yourself means looking at your sharper edges alongside your strengths.</p>
+        <div class="test-traits">
+          <span style="color:var(--c-narc)">Narcissism</span>
+          <span style="color:var(--c-mach)">Machiavellianism</span>
+          <span style="color:var(--c-psych)">Psychopathy</span>
+        </div>
+        <div class="test-cta"><span class="test-cta-label">Take test →</span></div>
+      </article>
+
+    </div>
+
+    <section id="overall-section" class="overall-section"></section>
+
+    <footer>
+      <p>These assessments are for self-reflection and educational purposes only, not a clinical diagnosis.</p>
+    </footer>
+
+  </div>
+  <script src="index.js"></script>
+  <script src="persona-store.js"></script>
+  <script src="overall.js"></script>
+</body>
+
+</html>

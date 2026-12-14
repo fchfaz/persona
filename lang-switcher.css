@@ -1,0 +1,556 @@
+.top-nav {
+    position: static;
+    width: 100%;
+    max-width: var(--container-max, 1020px);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 32px;
+}
+
+.lang-switcher {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    overflow: hidden;
+}
+
+.lang-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 16px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: background-color 0.18s cubic-bezier(0.22, 1, 0.36, 1), color 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    border: none;
+    background: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.lang-btn:hover {
+    color: var(--ink);
+    background: var(--surface);
+}
+
+.lang-btn.active {
+    background: var(--ink);
+    color: var(--bg);
+}
+
+.lang-divider {
+    width: 1px;
+    height: 22px;
+    background: var(--border);
+    flex-shrink: 0;
+}
+
+.theme-switcher {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+.theme-opt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 0 14px;
+    color: var(--muted);
+    background: none;
+    line-height: 1;
+}
+
+.theme-opt svg {
+    width: 16px;
+    height: 16px;
+    display: block;
+}
+
+.theme-switcher:hover .theme-opt:not(.active) {
+    color: var(--ink);
+    background: var(--surface);
+}
+
+.theme-opt.active {
+    background: var(--ink);
+    color: var(--bg);
+}
+
+@media (max-width: 600px) {
+    .top-nav {
+        margin-bottom: 24px;
+        gap: 8px;
+    }
+    .lang-btn {
+        min-height: 44px;
+        padding: 0 14px;
+    }
+    .theme-opt {
+        min-height: 44px;
+        padding: 0 12px;
+    }
+}
+
+:root[data-theme="dark"] {
+    --bg: #121316;
+    --surface: #191b20;
+    --card: #1f2228;
+    --border: #2e323b;
+    --border-strong: #454b58;
+    --ink: #f2f0ec;
+    --ink-soft: #d5d2cb;
+    --muted: #9fa4ae;
+    --on-accent: #121316;
+
+    --O: #5bafc7;
+    --C: #72b061;
+    --E: #d98945;
+    --A: #de6f92;
+    --N: #a485d6;
+    --c-O: #5bafc7;
+    --c-C: #72b061;
+    --c-E: #d98945;
+    --c-A: #de6f92;
+    --c-N: #a485d6;
+
+    --accent-1: #5bafc7;
+    --accent-2: #cc8b45;
+    --accent-3: #56b395;
+    --accent-4: #dc6c6c;
+
+    --secure: #56b395;
+    --anxious: #de6f92;
+    --avoidant: #689cd0;
+    --disorganized: #a485d6;
+    --c-secure: #56b395;
+    --c-anxious: #de6f92;
+    --c-avoidant: #689cd0;
+    --c-disorganized: #a485d6;
+
+    --narc: #cc8b45;
+    --mach: #9582c7;
+    --psych: #dc6c6c;
+    --c-narc: #cc8b45;
+    --c-mach: #9582c7;
+    --c-psych: #dc6c6c;
+
+    --T1: #cc8b45;
+    --T2: #de6f92;
+    --T3: #d98945;
+    --T4: #a485d6;
+    --T5: #5bafc7;
+    --T6: #56b395;
+    --T7: #cca049;
+    --T8: #dc6c6c;
+    --T9: #72b061;
+}
+
+[data-theme="dark"] .test-card:hover {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+}
+
+[data-theme="dark"] .result-header {
+    background: var(--card);
+    color: var(--ink);
+    border: 1px solid var(--border);
+}
+
+[data-theme="dark"] .result-eyebrow,
+[data-theme="dark"] .result-desc {
+    color: var(--muted);
+}
+
+[data-theme="dark"] .result-header[style*="background"] {
+    color: var(--on-accent);
+    border-color: transparent;
+}
+
+[data-theme="dark"] .result-header[style*="background"] .result-eyebrow {
+    color: rgba(18, 19, 22, 0.78);
+}
+
+[data-theme="dark"] .result-header[style*="background"] .result-desc {
+    color: rgba(18, 19, 22, 0.9);
+}
+
+.image-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(12, 13, 16, 0.72);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    animation: backdropFadeIn 180ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.image-modal-dialog {
+    width: 100%;
+    max-width: 520px;
+    max-height: 92vh;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    animation: modalPopIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.image-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.image-modal-title {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+}
+
+.image-modal-hint {
+    font-size: 0.84375rem;
+    color: var(--muted);
+    line-height: 1.5;
+}
+
+.image-modal-close {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    color: var(--ink-soft);
+    font-family: inherit;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    min-height: 40px;
+    padding: 0 14px;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: border-color 0.18s ease, color 0.18s ease;
+}
+
+.image-modal-close:hover {
+    border-color: var(--ink);
+    color: var(--ink);
+}
+
+.image-modal-body {
+    padding: 18px 22px;
+    overflow-y: auto;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+}
+
+.image-modal-preview {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+}
+
+.image-modal-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+    padding: 16px 22px;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.leave-modal-dialog {
+    width: 100%;
+    max-width: 440px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.24);
+    animation: modalPopIn 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.leave-modal-body {
+    padding: 24px 24px 20px;
+}
+
+.leave-modal-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-4, #8b2e2e);
+    margin-bottom: 8px;
+}
+
+.leave-modal-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 1.75rem;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 10px;
+}
+
+.leave-modal-desc {
+    font-size: 0.96875rem;
+    line-height: 1.65;
+    color: var(--ink-soft);
+}
+
+.leave-modal-progress {
+    margin-top: 14px;
+    padding: 10px 14px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.8125rem;
+    color: var(--muted);
+}
+
+.leave-modal-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 16px 24px;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+}
+
+.leave-btn-stay,
+.leave-btn-leave {
+    min-height: 46px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+}
+
+.leave-btn-stay {
+    background: var(--ink);
+    color: var(--bg);
+    border: 1px solid var(--ink);
+}
+
+.leave-btn-stay:hover {
+    opacity: 0.88;
+}
+
+.leave-btn-leave {
+    background: var(--card);
+    color: var(--ink-soft);
+    border: 1px solid var(--border);
+}
+
+.leave-btn-leave:hover {
+    border-color: var(--accent-4, #8b2e2e);
+    color: var(--accent-4, #8b2e2e);
+}
+
+@media (max-width: 480px) {
+    .leave-modal-actions {
+        grid-template-columns: 1fr;
+    }
+}
+
+@keyframes backdropFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes modalPopIn {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 8px, 0) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+@keyframes navEnterInitial {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 10px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@keyframes navEnterForward {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 16px, 0) scale(0.994);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+@keyframes navEnterBack {
+    from {
+        opacity: 0;
+        transform: translate3d(0, -12px, 0) scale(0.994);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+}
+
+@keyframes navEnterLangToId {
+    from {
+        opacity: 0;
+        transform: translate3d(16px, 0, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@keyframes navEnterLangToEn {
+    from {
+        opacity: 0;
+        transform: translate3d(-16px, 0, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+@keyframes navCardStagger {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 12px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+:root[data-nav-enter="initial"] .container {
+    animation: navEnterInitial 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+:root[data-nav-enter="forward"] .container {
+    animation: navEnterForward 340ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: opacity, transform;
+}
+
+:root[data-nav-enter="back"] .container {
+    animation: navEnterBack 320ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: opacity, transform;
+}
+
+:root[data-nav-enter="lang-to-id"] .container {
+    animation: navEnterLangToId 300ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: opacity, transform;
+}
+
+:root[data-nav-enter="lang-to-en"] .container {
+    animation: navEnterLangToEn 300ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    will-change: opacity, transform;
+}
+
+:root[data-nav-enter^="lang-"] .container header,
+:root[data-nav-enter^="lang-"] .container .tests-grid,
+:root[data-nav-enter^="lang-"] .container .overall-section,
+:root[data-nav-enter^="lang-"] .container #start-screen,
+:root[data-nav-enter^="lang-"] .container footer {
+    animation: none;
+}
+
+:root[data-nav-enter="initial"] .test-card,
+:root[data-nav-enter="back"] .test-card,
+:root[data-nav-enter="forward"] .test-card {
+    animation: navCardStagger 360ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+:root[data-nav-enter="initial"] .test-card:nth-child(1),
+:root[data-nav-enter="back"] .test-card:nth-child(1),
+:root[data-nav-enter="forward"] .test-card:nth-child(1) { animation-delay: 0ms; }
+:root[data-nav-enter="initial"] .test-card:nth-child(2),
+:root[data-nav-enter="back"] .test-card:nth-child(2),
+:root[data-nav-enter="forward"] .test-card:nth-child(2) { animation-delay: 45ms; }
+:root[data-nav-enter="initial"] .test-card:nth-child(3),
+:root[data-nav-enter="back"] .test-card:nth-child(3),
+:root[data-nav-enter="forward"] .test-card:nth-child(3) { animation-delay: 90ms; }
+:root[data-nav-enter="initial"] .test-card:nth-child(4),
+:root[data-nav-enter="back"] .test-card:nth-child(4),
+:root[data-nav-enter="forward"] .test-card:nth-child(4) { animation-delay: 135ms; }
+
+:root[data-nav-leave] .container {
+    pointer-events: none;
+    will-change: opacity, transform;
+    transition: opacity 175ms cubic-bezier(0.4, 0, 1, 1), transform 175ms cubic-bezier(0.4, 0, 1, 1);
+}
+
+:root[data-nav-leave="forward"] .container {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0) scale(0.992);
+}
+
+:root[data-nav-leave="back"] .container {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.992);
+}
+
+:root[data-nav-leave="lang-to-id"] .container {
+    opacity: 0;
+    transform: translate3d(-14px, 0, 0);
+}
+
+:root[data-nav-leave="lang-to-en"] .container {
+    opacity: 0;
+    transform: translate3d(14px, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :root[data-nav-enter] .container,
+    :root[data-nav-enter] .test-card,
+    .image-modal-backdrop,
+    .image-modal-dialog,
+    .leave-modal-dialog {
+        animation: none !important;
+    }
+    :root[data-nav-leave] .container {
+        transition: none !important;
+    }
+}

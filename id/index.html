@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PersonA - Tes Kepribadian</title>
+<meta name="description" content="Kumpulan tes kepribadian berbasis psikologi. Kenali dirimu lewat Big Five, Enneagram, Teori Kelekatan, dan Dark Triad.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../index.css">
+<link rel="stylesheet" href="../lang-switcher.css">
+<script src="../theme.js"></script>
+</head>
+<body>
+<nav class="top-nav">
+  <div class="lang-switcher">
+    <a href="../index.html" class="lang-btn">EN</a>
+    <div class="lang-divider"></div>
+    <a href="index.html" class="lang-btn active">ID</a>
+  </div>
+  <button type="button" class="theme-switcher" id="theme-toggle" aria-label="Ubah tema gelap atau terang" aria-pressed="false" title="Ubah tema">
+    <span class="theme-opt active" data-theme-opt="light" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></span>
+    <span class="lang-divider" aria-hidden="true"></span>
+    <span class="theme-opt" data-theme-opt="dark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></span>
+  </button>
+</nav>
+<div class="container">
+
+  <header>
+    <div class="eyebrow">Kumpulan Tes Kepribadian</div>
+    <h1><span>Persona</span></h1>
+    <p class="subtitle">Pilih tes kepribadian yang ingin kamu jalani</p>
+  </header>
+
+  <div class="tests-grid">
+
+    <article class="test-card" id="card-bigfive">
+      <div class="test-card-top">
+        <div class="test-tag" style="color:var(--accent-1)">Ilmiah</div>
+        <div class="test-questions">25 pertanyaan</div>
+      </div>
+      <div class="test-icon" style="color:var(--accent-1)">O C E A N</div>
+      <h2 class="test-title"><a href="../ocean/id/index.html" class="test-card-link">Big Five</a></h2>
+      <p class="test-sub">Model OCEAN</p>
+      <p class="test-desc">Tes kepribadian yang paling diakui secara ilmiah. Tes ini menilai lima sifat utamamu tanpa mengotak-ngotakkan kepribadian, jadi hasilnya lebih akurat dan personal.</p>
+      <div class="test-traits">
+        <span style="color:var(--c-O)">Keterbukaan</span>
+        <span style="color:var(--c-C)">Ketelitian</span>
+        <span style="color:var(--c-E)">Ekstraversi</span>
+        <span style="color:var(--c-A)">Keramahan</span>
+        <span style="color:var(--c-N)">Neurotisisme</span>
+      </div>
+      <div class="test-cta"><span class="test-cta-label">Mulai tes →</span></div>
+    </article>
+
+    <article class="test-card" id="card-enneagram">
+      <div class="test-card-top">
+        <div class="test-tag" style="color:var(--accent-2)">Tipologi</div>
+        <div class="test-questions">36 pertanyaan</div>
+      </div>
+      <div class="test-icon" style="color:var(--accent-2)">①②③④⑤⑥⑦⑧⑨</div>
+      <h2 class="test-title"><a href="../enneagram/id/index.html" class="test-card-link">Enneagram</a></h2>
+      <p class="test-sub">Sembilan Tipe Kepribadian</p>
+      <p class="test-desc">Model kepribadian dengan 9 tipe yang saling berhubungan. Tes ini lebih fokus ngebahas motivasi dan ketakutan tersembunyimu, bukan cuma sekadar menilai perilakumu dari luar.</p>
+      <div class="test-traits">
+        <span style="color:var(--accent-2)">Motivasi Inti</span>
+        <span style="color:var(--accent-2)">Ketakutan Dasar</span>
+        <span style="color:var(--accent-2)">Tipe Sayap</span>
+      </div>
+      <div class="test-cta"><span class="test-cta-label">Mulai tes →</span></div>
+    </article>
+
+    <article class="test-card" id="card-attachment">
+      <div class="test-card-top">
+        <div class="test-tag" style="color:var(--accent-3)">Relasional</div>
+        <div class="test-questions">28 pertanyaan</div>
+      </div>
+      <div class="test-icon" style="color:var(--accent-3)">◎</div>
+      <h2 class="test-title"><a href="../attachment/id/index.html" class="test-card-link">Attachment Theory</a></h2>
+      <p class="test-sub">Empat Gaya Kelekatan</p>
+      <p class="test-desc">Tes ini membantu kamu memahami caramu menjalin hubungan dengan orang lain, merespons kedekatan, dan menjaga batasan.</p>
+      <div class="test-traits">
+        <span style="color:var(--c-secure)">Aman</span>
+        <span style="color:var(--c-anxious)">Cemas</span>
+        <span style="color:var(--c-avoidant)">Menghindar</span>
+        <span style="color:var(--c-disorganized)">Disorganisasi</span>
+      </div>
+      <div class="test-cta"><span class="test-cta-label">Mulai tes →</span></div>
+    </article>
+
+    <article class="test-card" id="card-darktriad">
+      <div class="test-card-top">
+        <div class="test-tag" style="color:var(--accent-4)">Bayangan</div>
+        <div class="test-questions">27 pertanyaan</div>
+      </div>
+      <div class="test-icon" style="color:var(--accent-4)">▲</div>
+      <h2 class="test-title"><a href="../dark-triad/id/index.html" class="test-card-link">Dark Triad</a></h2>
+      <p class="test-sub">Narsisisme · Machiavellianisme · Psikopati</p>
+      <p class="test-desc">Tes ini ngukur tiga sifat kepribadian "gelap" pada dirimu. Cocok buat kamu yang pengen bener-bener kenal diri sendiri secara utuh, baik sisi terang maupun sisi gelapnya.</p>
+      <div class="test-traits">
+        <span style="color:var(--c-narc)">Narsisisme</span>
+        <span style="color:var(--c-mach)">Machiavellianisme</span>
+        <span style="color:var(--c-psych)">Psikopati</span>
+      </div>
+      <div class="test-cta"><span class="test-cta-label">Mulai tes →</span></div>
+    </article>
+
+  </div>
+
+  <section id="overall-section" class="overall-section"></section>
+
+  <footer>
+    <p>Semua tes ini ditujukan untuk refleksi diri dan hiburan ya, bukan untuk diagnosis medis.</p>
+  </footer>
+
+</div>
+<script src="../index.js"></script>
+<script src="../persona-store.js"></script>
+<script src="../overall.js"></script>
+</body>
+</html>
